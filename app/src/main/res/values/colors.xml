@@ -1,0 +1,9 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="TituloTexto">#FFFFFF</color>
+    <color name="BotonColor">#441C76</color>
+    <color name="EditTextFondo">#FFFFFF</color>
+    <color name="FondoPantalla">#ABA1D5</color>
+    <color name="ErrorColor">#FF5252</color> <!-- rojo para errores -->
+</resources>
